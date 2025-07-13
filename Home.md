@@ -1,6 +1,6 @@
 Welcome to the ROS-WSL wiki!
 
-1 paso abrir Windows PowerShell modo Administrador
+1.- paso abrir Windows PowerShell modo Administrador
 2.- en terminal poner esto
 
 ` wsl -d Ubuntu-22.04`
