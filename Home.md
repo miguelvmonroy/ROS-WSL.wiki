@@ -6,5 +6,6 @@ Welcome to the ROS-WSL wiki!
 
 ` wsl -d Ubuntu-22.04`
 
-3.- abrir turtle 
+3.- abrir turtle.
+
 `ros2 run turtlesim turtle_teleop_key`
